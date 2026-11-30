@@ -1,0 +1,3 @@
+Model,Accuracy (%)
+Default Decision Tree,91.23
+Tuned Decision Tree,92.11
