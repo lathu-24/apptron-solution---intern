@@ -1,0 +1,5 @@
+Model,Baseline Accuracy,Tuned Accuracy,Improvement (percentage points)
+Logistic Regression,98.25,98.25,0.0
+Decision Tree,91.23,92.11,0.88
+KNN,95.61,97.37,1.75
+Random Forest,95.61,94.74,-0.88

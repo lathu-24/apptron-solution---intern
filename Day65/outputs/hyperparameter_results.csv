@@ -1,0 +1,5 @@
+Model,Tuning Method,Best Parameters,Best CV Score,Search Time
+Logistic Regression,GridSearchCV,"{'model__C': 0.1, 'model__solver': 'liblinear'}",0.9802197802197803,1.8098633289337158
+Decision Tree,GridSearchCV,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_split': 5}",0.9384615384615385,0.3144700527191162
+KNN,GridSearchCV + Pipeline,"{'model__metric': 'euclidean', 'model__n_neighbors': 7, 'model__weights': 'uniform'}",0.9714285714285715,0.1682441234588623
+Random Forest,RandomizedSearchCV,"{'n_estimators': 50, 'min_samples_split': 5, 'min_samples_leaf': 2, 'max_depth': None}",0.9604395604395606,2.9875338077545166
