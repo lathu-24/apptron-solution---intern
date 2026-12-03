@@ -1,0 +1,21 @@
+Student ID,Actual Result,Predicted Result,Actual Status,Predicted Status,Prediction Status
+1,1,1,Pass,Pass,Correct
+2,0,0,Fail,Fail,Correct
+3,1,1,Pass,Pass,Correct
+4,1,0,Pass,Fail,Incorrect
+5,0,0,Fail,Fail,Correct
+6,1,1,Pass,Pass,Correct
+7,0,1,Fail,Pass,Incorrect
+8,1,1,Pass,Pass,Correct
+9,0,0,Fail,Fail,Correct
+10,1,1,Pass,Pass,Correct
+11,1,0,Pass,Fail,Incorrect
+12,0,0,Fail,Fail,Correct
+13,1,1,Pass,Pass,Correct
+14,0,0,Fail,Fail,Correct
+15,1,1,Pass,Pass,Correct
+16,0,0,Fail,Fail,Correct
+17,1,1,Pass,Pass,Correct
+18,1,0,Pass,Fail,Incorrect
+19,0,0,Fail,Fail,Correct
+20,1,1,Pass,Pass,Correct
