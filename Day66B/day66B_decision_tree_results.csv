@@ -1,0 +1,7 @@
+max_depth,training_accuracy,testing_accuracy,accuracy_difference
+2,95.82,89.47,6.35
+3,97.58,93.86,3.72
+5,99.34,92.11,7.23
+8,100.0,91.23,8.77
+10,100.0,91.23,8.77
+None,100.0,91.23,8.77
