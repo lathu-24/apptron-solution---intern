@@ -1,0 +1,21 @@
+Email ID,Actual Label,Predicted Label,Actual Status,Predicted Status
+1,1,1,Spam,Spam
+2,0,0,Not Spam,Not Spam
+3,1,1,Spam,Spam
+4,1,0,Spam,Not Spam
+5,0,0,Not Spam,Not Spam
+6,1,1,Spam,Spam
+7,0,1,Not Spam,Spam
+8,1,1,Spam,Spam
+9,0,0,Not Spam,Not Spam
+10,1,1,Spam,Spam
+11,0,0,Not Spam,Not Spam
+12,1,1,Spam,Spam
+13,0,0,Not Spam,Not Spam
+14,1,1,Spam,Spam
+15,1,0,Spam,Not Spam
+16,0,0,Not Spam,Not Spam
+17,0,1,Not Spam,Spam
+18,1,1,Spam,Spam
+19,1,1,Spam,Spam
+20,0,0,Not Spam,Not Spam

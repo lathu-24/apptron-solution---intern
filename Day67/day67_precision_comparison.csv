@@ -1,0 +1,3 @@
+Method,Precision,Precision (%)
+Manual Calculation,0.8181818181818182,81.81818181818183
+Scikit-learn,0.8181818181818182,81.81818181818183
