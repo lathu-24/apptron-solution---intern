@@ -1,0 +1,21 @@
+Customer ID,Actual Churn,Predicted Churn,Actual Status,Predicted Status
+1,1,1,Left,Left
+2,0,0,Stayed,Stayed
+3,1,1,Left,Left
+4,1,0,Left,Stayed
+5,0,0,Stayed,Stayed
+6,1,1,Left,Left
+7,0,0,Stayed,Stayed
+8,1,1,Left,Left
+9,1,0,Left,Stayed
+10,0,0,Stayed,Stayed
+11,1,1,Left,Left
+12,0,1,Stayed,Left
+13,1,1,Left,Left
+14,1,1,Left,Left
+15,0,0,Stayed,Stayed
+16,1,1,Left,Left
+17,0,0,Stayed,Stayed
+18,1,1,Left,Left
+19,0,0,Stayed,Stayed
+20,1,0,Left,Stayed

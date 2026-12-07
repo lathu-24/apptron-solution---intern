@@ -1,0 +1,3 @@
+Method,Recall,Recall (%)
+Manual Calculation,0.75,75.0
+Scikit-learn,0.75,75.0
