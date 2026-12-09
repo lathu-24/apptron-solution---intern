@@ -1,0 +1,30 @@
+
+FINAL CLASSIFICATION PERFORMANCE ANALYSIS
+
+1. Highest Precision:
+   Logistic Regression
+   Score: 0.9861
+
+2. Highest Recall:
+   Logistic Regression
+   Score: 0.9861
+
+3. Highest F1-Score:
+   Logistic Regression
+   Score: 0.9861
+
+4. Most False Positives:
+   Decision Tree
+   Count: 3
+
+5. Most False Negatives:
+   Decision Tree
+   Count: 7
+
+6. Recommended Model:
+   Logistic Regression
+
+Reason:
+   This model achieved the highest F1-Score,
+   providing the best balance between Precision
+   and Recall among the four tested models.
